@@ -27,11 +27,13 @@ function About() {
             </h2>
 
             <p className="text-gray-400 leading-8 text-lg">
-              I'm a passionate developer who enjoys creating
-              beautiful and scalable web applications.
-              Currently learning React, Node.js and backend
-              development while solving DSA problems and
-              building projects.
+              Computer Science Engineering student passionate about building modern web applications and solving real-world problems through technology.
+            </p>
+            <p className="text-gray-400 leading-8 text-lg mt-4">
+              I enjoy creating responsive user interfaces, developing scalable applications, and transforming ideas into functional digital products.
+            </p>
+            <p className="text-gray-400 leading-8 text-lg mt-4">
+              Currently focused on Full Stack Development, Data Structures & Algorithms, and building production-level applications using modern web technologies.
             </p>
 
           </div>

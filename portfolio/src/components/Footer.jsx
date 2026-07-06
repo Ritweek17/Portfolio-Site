@@ -1,7 +1,6 @@
 import {
   FaGithub,
   FaLinkedin,
-  FaEnvelope,
   FaCode,
 } from "react-icons/fa";
 
@@ -56,7 +55,7 @@ function Footer() {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/ritweek17"
+            href="https://www.linkedin.com/in/ritweek17/"
             target="_blank"
             rel="noopener noreferrer"
             className="
@@ -74,23 +73,7 @@ function Footer() {
           </a>
 
           <a
-            href="mailto:ritweekdubey2006@gmail.com"
-            className="
-              text-gray-400
-              p-3
-              rounded-full
-              hover:bg-[#14283B]
-              hover:text-orange-500
-              hover:scale-110
-              transition-all
-              duration-300
-            "
-          >
-            <FaEnvelope />
-          </a>
-
-          <a
-            href="https://leetcode.com/u/Ritweek_Dubey/"
+            href="https://lnkd.in/gfWqr8HD"
             target="_blank"
             rel="noopener noreferrer"
             className="
@@ -103,6 +86,7 @@ function Footer() {
               transition-all
               duration-300
             "
+            title="Coding Profiles"
           >
             <FaCode />
           </a>
@@ -111,10 +95,15 @@ function Footer() {
 
       </div>
 
-      {/* Copyright */}
-      <p className="text-center text-gray-500 mt-10 text-sm">
-        © 2026 Ritweek Dubey. All rights reserved.
-      </p>
+      {/* Credit and Copyright */}
+      <div className="flex flex-col md:flex-row items-center justify-between mt-10 text-sm text-gray-500 border-t border-[#1F3A52]/30 pt-6 gap-4">
+        <p>
+          Built with React.js &amp; Tailwind CSS
+        </p>
+        <p>
+          © 2026 Ritweek Dubey. All rights reserved.
+        </p>
+      </div>
 
     </footer>
   );

@@ -205,7 +205,10 @@ function Hero() {
         {/* Avatar */}
         <motion.img
           src="/profile.png"
-          alt="profile"
+          alt="Ritweek Dubey - Full Stack Developer Profile"
+          width={600}
+          height={600}
+          fetchPriority="high"
           className="
 relative
 z-10

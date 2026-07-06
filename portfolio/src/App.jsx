@@ -7,6 +7,7 @@ import About from "./components/About";
 import TechMarquee from "./components/TechMarquee";
 import TechStack from "./components/TechStack";
 import Projects from "./components/Projects";
+import CodingProfiles from "./components/CodingProfiles";
 import Certification from "./components/Certification";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -58,7 +59,7 @@ function App() {
       <Navbar />
 
       {/* Main Content */}
-      <main className="relative z-10">
+      <main className="relative z-10 pt-20 md:pt-24 lg:pt-28">
         <Hero />
 
 <Reveal>
@@ -75,6 +76,10 @@ function App() {
 
 <Reveal>
   <Projects />
+</Reveal>
+
+<Reveal>
+  <CodingProfiles />
 </Reveal>
 
 <Reveal>
