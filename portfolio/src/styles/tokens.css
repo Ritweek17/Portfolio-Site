@@ -1,0 +1,168 @@
+:root,
+[data-theme="light"] {
+  /* Daylight Page Surfaces (Below Hero) */
+  --surface-canvas: #F3F5F2;
+  --surface-elevated: #FAFBFA;
+  --surface-muted: #E6ECE7;
+  --surface-contrast: #16202C;
+  --surface-contrast-deep: #0F1722;
+  --surface-nav: rgba(255, 255, 255, 0.72);
+  --surface-callout: rgba(255, 255, 255, 0.78);
+  --surface-panel: rgba(250, 252, 254, 0.92);
+  --surface-backdrop: rgba(18, 28, 40, 0.45);
+
+  /* Daylight Text Colors */
+  --text-primary: #182230;
+  --text-secondary: #4B5868;
+  --text-accent: #2D5A7B;
+  --text-sage: #46684E;
+  --text-on-contrast: #F4F7FA;
+  --text-on-contrast-muted: #C7D4E2;
+
+  /* Daylight Borders & Handwritten Callouts */
+  --border-subtle: rgba(24, 34, 48, 0.13);
+  --border-strong: rgba(24, 34, 48, 0.28);
+  --callout-ink: #162231;
+  --callout-shadow: 0 1px 10px rgba(255, 255, 255, 0.85);
+  --arrow-stroke: rgba(22, 34, 49, 0.84);
+
+  /* Huge Condensed Wordmark (Light Mode Crisp Daylight Contrast) */
+  --wordmark-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(241, 248, 255, 0.9) 58%,
+    rgba(210, 231, 250, 0.65) 100%
+  );
+  --wordmark-fallback: rgba(255, 255, 255, 0.92);
+  --wordmark-shadow: 0 10px 32px rgba(20, 52, 88, 0.28);
+
+  /* Silhouette Tones (Temporary foreground neutral figure) */
+  --silhouette-top: #1E2938;
+  --silhouette-bottom: #131B26;
+  --silhouette-rim: rgba(255, 255, 255, 0.55);
+
+  /* Shadows */
+  --shadow-card: 0 2px 6px rgba(24, 34, 48, 0.05), 0 12px 28px rgba(24, 34, 48, 0.07);
+  --shadow-stage: 0 24px 64px rgba(24, 34, 48, 0.18);
+
+  /* Typography Stacks — Editorial Serif Display + Crisp Geometric Sans + JetBrains Mono */
+  --font-wordmark-condensed: 'Barlow Semi Condensed', 'Oswald', 'Archivo Black', 'Arial Black', sans-serif;
+  --font-display-serif: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans-body: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono-meta: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+  --font-handwritten: 'Bradley Hand', 'Segoe Print', 'Snell Roundhand', 'Apple Chancery', cursive;
+
+  /* Restrained Color Identity Tones (Daylight) */
+  --tone-amber-bg: rgba(245, 158, 11, 0.16);
+  --tone-amber-border: rgba(180, 83, 9, 0.34);
+  --tone-amber-ink: #92400E;
+  --tone-teal-bg: rgba(13, 148, 136, 0.15);
+  --tone-teal-border: rgba(15, 118, 110, 0.34);
+  --tone-teal-ink: #115E59;
+  --tone-violet-bg: rgba(124, 58, 237, 0.14);
+  --tone-violet-border: rgba(109, 40, 217, 0.32);
+  --tone-violet-ink: #5B21B6;
+  --tone-emerald-bg: rgba(16, 185, 129, 0.15);
+  --tone-emerald-border: rgba(4, 120, 87, 0.34);
+  --tone-emerald-ink: #065F46;
+  --tone-blue-bg: rgba(37, 99, 235, 0.14);
+  --tone-blue-border: rgba(29, 78, 216, 0.34);
+  --tone-blue-ink: #1E40AF;
+  --tone-indigo-bg: rgba(79, 70, 229, 0.14);
+  --tone-indigo-border: rgba(67, 56, 202, 0.34);
+  --tone-indigo-ink: #3730A3;
+  --tone-rose-bg: rgba(225, 29, 72, 0.13);
+  --tone-rose-border: rgba(190, 18, 60, 0.32);
+  --tone-rose-ink: #9F1239;
+  --tone-coral-bg: rgba(234, 88, 12, 0.14);
+  --tone-coral-border: rgba(194, 65, 12, 0.32);
+  --tone-coral-ink: #9A3412;
+  --tone-bronze-bg: rgba(180, 118, 52, 0.15);
+  --tone-bronze-border: rgba(146, 84, 24, 0.34);
+  --tone-bronze-ink: #783F12;
+  --tone-slate-bg: rgba(51, 65, 85, 0.13);
+  --tone-slate-border: rgba(30, 41, 59, 0.3);
+  --tone-slate-ink: #1E293B;
+}
+
+[data-theme="dark"] {
+  /* Editorial Night Page Surfaces (Below Hero) */
+  --surface-canvas: #0E1520;
+  --surface-elevated: #151D29;
+  --surface-muted: #111925;
+  --surface-contrast: #F0EAE0;
+  --surface-contrast-deep: #E2DCD2;
+  --surface-nav: rgba(18, 26, 38, 0.78);
+  --surface-callout: rgba(21, 29, 41, 0.82);
+  --surface-panel: rgba(21, 29, 41, 0.88);
+  --surface-backdrop: rgba(6, 10, 17, 0.74);
+
+  /* Editorial Night Text Colors — Warm Alabaster, Warm Stone, Dusty Slate Blue & Muted Sage */
+  --text-primary: #F0EAE0;
+  --text-secondary: #A9A49A;
+  --text-accent: #7D9AB6;
+  --text-sage: #89978B;
+  --text-slate: #8494A6;
+  --text-teal: #6D9A99;
+  --text-coral: #D77B65;
+  --text-on-contrast: #151D29;
+  --text-on-contrast-muted: #465366;
+
+  /* Nighttime Borders & Handwritten Callouts */
+  --border-subtle: rgba(240, 234, 224, 0.13);
+  --border-strong: rgba(125, 154, 182, 0.34);
+  --callout-ink: #F0EAE0;
+  --callout-shadow: 0 2px 12px rgba(4, 10, 22, 0.85);
+  --arrow-stroke: rgba(240, 234, 224, 0.9);
+
+  /* Huge Condensed Wordmark (Night Mode Luminous Moonlight) */
+  --wordmark-gradient: linear-gradient(
+    180deg,
+    rgba(232, 241, 255, 0.9) 0%,
+    rgba(192, 212, 242, 0.62) 60%,
+    rgba(148, 178, 220, 0.34) 100%
+  );
+  --wordmark-fallback: rgba(214, 228, 248, 0.78);
+  --wordmark-shadow: 0 14px 44px rgba(3, 8, 18, 0.55);
+
+  /* Silhouette Tones (Temporary foreground neutral figure) */
+  --silhouette-top: #D9E4F2;
+  --silhouette-bottom: #A8BAD2;
+  --silhouette-rim: rgba(255, 255, 255, 0.6);
+
+  /* Shadows */
+  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.25), 0 14px 34px rgba(0, 0, 0, 0.32);
+  --shadow-stage: 0 28px 72px rgba(0, 0, 0, 0.55);
+
+  /* Restrained Color Identity Tones (Editorial Night) */
+  --tone-amber-bg: rgba(112, 140, 168, 0.16);
+  --tone-amber-border: rgba(125, 154, 182, 0.36);
+  --tone-amber-ink: #A3BED8;
+  --tone-teal-bg: rgba(20, 184, 166, 0.17);
+  --tone-teal-border: rgba(45, 212, 191, 0.38);
+  --tone-teal-ink: #5EEAD4;
+  --tone-violet-bg: rgba(139, 92, 246, 0.18);
+  --tone-violet-border: rgba(167, 139, 250, 0.38);
+  --tone-violet-ink: #C4B5FD;
+  --tone-emerald-bg: rgba(16, 185, 129, 0.17);
+  --tone-emerald-border: rgba(52, 211, 153, 0.38);
+  --tone-emerald-ink: #6EE7B7;
+  --tone-blue-bg: rgba(59, 130, 246, 0.18);
+  --tone-blue-border: rgba(96, 165, 250, 0.4);
+  --tone-blue-ink: #93C5FD;
+  --tone-indigo-bg: rgba(99, 102, 241, 0.18);
+  --tone-indigo-border: rgba(129, 140, 248, 0.4);
+  --tone-indigo-ink: #A5B4FC;
+  --tone-rose-bg: rgba(244, 63, 94, 0.17);
+  --tone-rose-border: rgba(251, 113, 133, 0.38);
+  --tone-rose-ink: #FDA4AF;
+  --tone-coral-bg: rgba(249, 115, 22, 0.17);
+  --tone-coral-border: rgba(251, 146, 60, 0.38);
+  --tone-coral-ink: #FDBA74;
+  --tone-bronze-bg: rgba(217, 149, 78, 0.18);
+  --tone-bronze-border: rgba(226, 168, 102, 0.4);
+  --tone-bronze-ink: #E5BA88;
+  --tone-slate-bg: rgba(148, 163, 184, 0.16);
+  --tone-slate-border: rgba(203, 213, 225, 0.34);
+  --tone-slate-ink: #E2E8F0;
+}

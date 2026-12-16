@@ -1,99 +1,57 @@
-import { useEffect } from "react";
-import Lenis from "lenis";
-
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import TechMarquee from "./components/TechMarquee";
-import TechStack from "./components/TechStack";
-import Projects from "./components/Projects";
-import CodingProfiles from "./components/CodingProfiles";
-import Certification from "./components/Certification";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import ScrollProgress from "./components/ScrollProgress";
-import MouseGlow from "./components/MouseGlow";
-import Reveal from "./components/Reveal";
+import { MotionConfig } from "framer-motion";
+import { usePrefersReducedMotion } from "./hooks/useMediaQuery";
+import { useLenisScroll } from "./hooks/useLenisScroll";
+import { useTheme } from "./hooks/useTheme";
+import SkipLink from "./components/layout/SkipLink";
+import ScrollProgress from "./components/ui/ScrollProgress";
+import Navbar from "./components/layout/Navbar";
+import CinematicEnvironment from "./components/three/CinematicEnvironment";
+import Hero from "./components/sections/Hero";
+import About from "./components/sections/About";
+import Skills from "./components/sections/Skills";
+import Projects from "./components/sections/Projects";
+import Experience from "./components/sections/Experience";
+import Leadership from "./components/sections/Leadership";
+import CodingProfiles from "./components/sections/CodingProfiles";
+import Certifications from "./components/sections/Certifications";
+import Contact from "./components/sections/Contact";
+import Footer from "./components/layout/Footer";
 
 function App() {
-  useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2,
-      smoothWheel: true,
-      touchMultiplier: 2,
-    });
-
-    let rafId;
-
-    const raf = (time) => {
-      lenis.raf(time);
-      rafId = requestAnimationFrame(raf);
-    };
-
-    rafId = requestAnimationFrame(raf);
-
-    return () => {
-      cancelAnimationFrame(rafId);
-      lenis.destroy();
-    };
-  }, []);
+  const prefersReducedMotion = usePrefersReducedMotion();
+  const { scrollToSection } = useLenisScroll(prefersReducedMotion);
+  const { theme, toggleTheme } = useTheme();
 
   return (
-    <div
-      className="
-        relative
-        min-h-screen
-        overflow-x-hidden
-        text-white
-        bg-gradient-to-b
-        from-[#08121C]
-        via-[#0D1B29]
-        to-[#08121C]
-      "
-    >
-      {/* Effects */}
-      <MouseGlow />
-      <ScrollProgress />
+    <MotionConfig reducedMotion="user">
+      <div className="theme-surface-transition relative min-h-screen text-ink">
+        {/* Persistent Continuous Day/Night Illustrated World */}
+        <CinematicEnvironment theme={theme} />
 
-      {/* Navbar */}
-      <Navbar />
+        <SkipLink onSkip={scrollToSection} />
+        <ScrollProgress />
 
-      {/* Main Content */}
-      <main className="relative z-10 pt-20 md:pt-24 lg:pt-28">
-        <Hero />
+        <Navbar
+          theme={theme}
+          onToggleTheme={toggleTheme}
+          onNavigate={scrollToSection}
+        />
 
-<Reveal>
-  <About />
-</Reveal>
+        <main id="main-content" tabIndex={-1} className="relative z-10 scroll-mt-24 outline-none">
+          <Hero theme={theme} onNavigate={scrollToSection} />
+          <About />
+          <Skills />
+          <Projects />
+          <Experience />
+          <Leadership />
+          <CodingProfiles />
+          <Certifications />
+          <Contact />
+        </main>
 
-<Reveal>
-  <TechMarquee />
-</Reveal>
-
-<Reveal>
-  <TechStack />
-</Reveal>
-
-<Reveal>
-  <Projects />
-</Reveal>
-
-<Reveal>
-  <CodingProfiles />
-</Reveal>
-
-<Reveal>
-  <Certification />
-</Reveal>
-
-<Reveal>
-  <Contact />
-</Reveal>
-      </main>
-
-      {/* Footer */}
-      <Footer />
-    </div>
+        <Footer onNavigate={scrollToSection} />
+      </div>
+    </MotionConfig>
   );
 }
 

@@ -1,11 +1,11 @@
 {
-  "name": "Ritweek Dubey Portfolio",
+  "name": "Ritweek Dubey | Full Stack Developer",
   "short_name": "Ritweek Dubey",
-  "description": "Full Stack Developer Portfolio",
+  "description": "Computer Science Engineering student and Full Stack Developer Portfolio",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#08121C",
-  "theme_color": "#f97316",
+  "background_color": "#F3EBDD",
+  "theme_color": "#292522",
   "icons": [
     {
       "src": "/favicon.svg",
